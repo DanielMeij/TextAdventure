@@ -294,3 +294,4 @@ while scene == "Mansion Entrance.":
                         choice = int(input("Input a Number: "))
                         if choice == 1:
                                 input("Colan Corvid: 'Who was the victim who was murdered?.'")
+                                input("")
