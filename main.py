@@ -532,5 +532,10 @@ while scene == "Ending":
                         input("Penelope: Glad to that you are here Colan.")
                 input("The boat arrive to pick Penelope up.")
                 input("Penelope Peacock: 'Well I guess this is a farewell.")
-                input('Colan Corvid: Farewell Penelope.')
-                
+                input("'Colan Corvid: Farewell Penelope.'")
+                input("'Penelope Peacock: Farewell Colan.'")
+        if relationship > 0:
+                input("And so, Colan Watches Penelope on the boast as it leaves.")
+                input("A Few days later Colan Recieved a Letter.")
+
+
