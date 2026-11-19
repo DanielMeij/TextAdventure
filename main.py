@@ -390,7 +390,7 @@ while scene == "Mansion Entrance.":
                                 input("Colan Corvid: Thats all of the questions I had. Thank you.")
                                 input("Mason Macaw: Hopefully my information Helped.")
                                 questions = False
-        if choice == 2:
+        elif choice == 2:
                 input("Colan Approached Mason Macaw to see if he knows anything.")
                 input("Mason Macaw: 'Detective! How are you doing?'")
                 input("Colan Corvid: (What Should I say?)")
@@ -482,7 +482,7 @@ while scene == "Mansion Entrance.":
                                 questions = False
                                 
                 input("Colan Corvid: (Thats everyone. Time to solve this mystery.)")
-                scene = "Main"
+        scene = "Main"
 
 while scene == "Main":
         input("Colan Corvid: (What Should I Do?)")
@@ -553,6 +553,7 @@ while scene == "Conclusion":
                 input("Colan Corvid: (As fast as a desert eagle, Mason Attempted to run fast to escape.)")
                 input("Colan Corvid: (Unfortunately for him, the police caught him in the end. He was arrested for the murder of Benjamin BlueJay.)")
                 input("Colan Corvid: (My job isn't over yet, I must meet with someone at the docks.)")
+                scene = "Ending"
 
 while scene == "Ending":
         input("Colan then meets Penelope at the docks")
