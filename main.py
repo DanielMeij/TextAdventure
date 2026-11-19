@@ -486,7 +486,8 @@ while scene == "Main":
         input("Colan Corvid: (What Should I Do?)")
         print("1. Interrogate the suspects.")
         print("2. Search for Clues.")
-        print("3. Conclude Your Answer.")
+        print("3. Look at notes.")
+        print("4. Conclude Your Answer.")
         choice = int(input("Input a Number: "))
         if choice == 1:
                 input("Colan Corvid: (Lets see what the suspects have to say?)")
@@ -498,6 +499,17 @@ while scene == "Main":
 
 while scene == "Conclusion":
         input("Colan gathers the police officers and the suspects.")
+        input("Police Officer: 'So, Who do we arrest?'")
+        input("Police Officer: 'Was it Mary?'")
+        input("Police Officer: 'Was it Harry?'")
+        input("Police Officer: 'Was it Ryan?'")
+        input("Police Officer: 'Or was it Mason?'")
+        input("Colan Corvid: (Who was the murderer?)")
+        print("1. Mary")
+        print("2. Harry")
+        print("3. Ryan")
+        print("4. Mason")
+        choice = int(input("Input a Number: "))
 
 while scene == "Ending":
         input("Colan then meets Penelope at the docks")
