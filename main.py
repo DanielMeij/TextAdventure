@@ -497,7 +497,7 @@ while scene == "Main":
                 scene = "Conclusion"
 
 while scene == "Conclusion":
-        input("Colan approaches the officers and the suspects.")
+        input("Colan gathers the police officers and the suspects.")
 
 while scene == "Ending":
         input("Colan then meets Penelope at the docks")
@@ -540,11 +540,25 @@ while scene == "Ending":
                 input("Dear Colan.")
                 input("How are you today?")
                 input("I want to thank you for your kinded heart to care for me.")
-                input("You brought back the nostalgia of when we first meet, and showed that you would still care for others.")
-                input("You are more than just a detecive, You are a friend.")
+                input("You brought back the nostalgia of when we first met, and showed that you would still care for others.")
+                input("You are more than just a detecive, You are a friend. I hope we see eachother again.")
                 input("Thank You.")
                 input("- Penelope Peacock.")
                 print("----------------------------------")
                 print("Ending 5/5: Love is Forever")
+                print("----------------------------------")
+                sys.exit(0)
+        else:
+                input("And so, Colan Watches Penelope on the boat as it leaves.")
+                input("A Few days later Colan Recieved a Letter.")
+                input("Dear Colan.")
+                input("How are you today?")
+                input("I feel dissapointed of how you treated me the last time we met.")
+                input("Its like you didn't care for me for all these years and pushed me away like i was nothing.")
+                input("I thought you were a friend but I guess not. I would not mind not seeing you again.")
+                input("A former friend.")
+                input("- Penelope Peacock.")
+                print("----------------------------------")
+                print("Ending 4/5: Heartless Detective")
                 print("----------------------------------")
                 sys.exit(0)
