@@ -3,6 +3,8 @@ import sys
 scene = "Office"
 questions = False
 relationship = 0
+notes = "notes: "
+correctAnswer = False
 
 while scene == "Office":
         input("Colan Corvid: (June 3, 1929: Birds Eye Police HQ)")
@@ -495,6 +497,21 @@ while scene == "Main":
         elif choice == 2:
                 input("Colan Corvid: (Lets Look for clues.)")
                 input("Colan Corvid: (Where should I Search?)")
+                print("1. Bathroom")
+                print("2. bedroom")
+                print("3. Meeting Room")
+                choice = int(input("Input a Number: "))
+                if choice == 1:
+                        input("Colan Corvid: (Lets Check the Bathroom)")
+                        scene = "Bathroom"
+                elif choice == 2:
+                        input("Colan Corvid: (Lets Check the Bedroom)")
+                        scene = "Bedroom"
+                elif choice == 3:
+                        input("Colan Corvid: (Lets Check the Meeting Room)")
+                        scene = "MeetingRoom"
+        elif choice == 3:
+                input()
         elif choice == 4:
                 input("Colan Corvid: (Looks Like I got my Answer.)")
                 scene = "Conclusion"
@@ -525,9 +542,17 @@ while scene == "Conclusion":
                 input("'Colan Corvid: was Ryan!'")
                 input("Ryan Robin: 'WHAT!'")
         elif choice == 4:
+                correctAnswer = True
                 input("'Colan Corvid: The Suspect who Murdered Benjamin BlueJay...'")
                 input("'Colan Corvid: was Mason!'")
                 input("Mason Macaw: 'What! How did you-'")
+                input("Colan Corvid: 'Firstly, Your Feather was found near Benjamin. It was Red.'")
+                input("Colan Corvid: 'Second, We found your journal. It turns out you hated Benjamin for using your money for his own gain.'")
+                input("Colan Corvid: 'Thirdly, You said that you checked you came back to the meeting room. But the chef and butler found you going to your bedroom at 1:00 PM.'")
+                input("Colan Corvid: Anything you would like to say?")
+                input("Colan Corvid: (As fast as a desert eagle, Mason Attempted to run fast to escape.)")
+                input("Colan Corvid: (Unfortunately for him, the police caught him in the end. He was arrested for the murder of Benjamin BlueJay.)")
+                input("Colan Corvid: (My job isn't over yet, I must meet with someone at the docks.)")
 
 while scene == "Ending":
         input("Colan then meets Penelope at the docks")
