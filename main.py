@@ -249,12 +249,9 @@ while scene == "Office":
                         input("Colan Hears a *Hmph from behind the door, then hears the sound high heels fading.")
         input("...")
         input("*Another Knock comes from your door.")
-        input("*Coming from under a door came a letter.")
-        input('It Reads: ')
-        input("Dear Colan Corvid. How are you at this very moment?")
-        input("There was a murder at my Mansion and we need your help to solve it.")
-        input("Thank You.")
-        input("- Mason Macaw.")
+        input("*A young Intern requested to open.")
+        input("Intern: Sir Sir, We got a call. from officers outside.")
+        input("")
         input("Colan Corvid: Looks like Retirment would have to wait. lets see who really done it.")
         scene = "Mansion Entrance."
 
@@ -291,7 +288,161 @@ while scene == "Mansion Entrance.":
                         print("1. 'Who was the victim who was murdered?.'")
                         print("2. 'Did you find any evidence to who done it?'")
                         print("3. 'Are there any suspects or witnesses that can lead closer?'")
+                        print("4. 'Thats all of the questions I had.'")
                         choice = int(input("Input a Number: "))
                         if choice == 1:
                                 input("Colan Corvid: 'Who was the victim who was murdered?.'")
-                                input("")
+                                input("Police Officer: The Victim's name is Bejamin BlueJay. He was an executive for Macaw Industries.")
+                                input("Police Officer: he was found in the bathroom, with 3 stabs to the chest.")
+                        elif choice == 2:
+                                input("Colan Corvid: 'Are there any suspects or witnesses that can lead closer?'")
+                                input("Police Officer: 'We searched for more evidence, but we haven't found anything leading to an answer.'")
+                        elif choice == 3:
+                                input("Colan Corvid: 'Are there any suspects or witnesses that can lead closer?'")
+                                input("Police Officer: 'We do have three suspects: '")
+                                input("Police Officer: '1. Mary Macaw. The Wife of Mason.'")
+                                input("Police Officer: '2. Harry Humming. The Chef of the Macaw Manor.'")
+                                input("Police Officer: '3. Ryan Robin. The Butler of the Macaw Manor.'")
+                                input("Police Officer: '4. Mason Macaw. The Owner of Macaw Manor and CEO of Macaw Industries.'")
+                        elif choice == 4:
+                                input("Colan Corvid: Thats all of the questions I had. Thank you.")
+                                input("Police Officer: No problem.")
+                                input("Colan Corvid: 'Now TO ask Mason what he saw?")
+                                questions = False
+                input("Colan Approached Mason Macaw to see if he knows anything.")
+                input("Mason Macaw: 'Detective! How are you doing?'")
+                input("Colan Corvid: (What Should I say?)")
+                print("1. 'Im doing good.'")
+                print("2. 'I Feel fine i think.'")
+                print("3. 'Not so good.'")
+                choice = int(input("Input a Number: "))
+                if choice == 1:
+                        input("Colan Corvid: 'I have been feeling great. Thank you.'")
+                        input("Mason Macaw: 'Thats perfect, even for a detective.'")
+                elif choice == 2:
+                        input("Colan Corvid: 'I had a rough sleep, but I should feel good for the day.'")
+                        input("Mason Macaw: 'Well at least your here to help me that is.'")
+                elif choice == 3:
+                        input("Colan Corvid: 'I went through a terrible night yesterday.'")
+                        input("police Officer: 'Well, Sometimes the most important job is the hardest, Haha!'")
+                input("Colan Corvid: I would like to ask you some questions about this case.")
+                input("Police Officer: Ask anything. I have some information.")
+                input("Colan Corvid: (What Should I ask?)")
+                questions = True
+                while  questions == True:
+                        print("1. 'Who was the victim who was murdered?.'")
+                        print("2. 'Do you know Who was the murderer?'")
+                        print("3. 'What happened during the murder?'")
+                        print("4. 'Thats all of the questions I had.'")
+                        choice = int(input("Input a Number: "))
+                        if choice == 1:
+                                input("Colan Corvid: 'Who was the victim who was murdered?.'")
+                                input("mason Macaw: It was an old friend of mine, His name was Benjamin Bluejay.")
+                                input("Police Officer: He helped me with management my company, It was a shame he was killed.")
+                        elif choice == 2:
+                                input("Colan Corvid: 'Do you have and clues on Who was the murderer?'")
+                                input("Mason Macaw: 'I, still have no clue who did it. And I don't have anything that would help yet.'")
+                        elif choice == 3:
+                                input("Colan Corvid: 'What happened during the murder?'")
+                                input("Mason Macaw: 'Yes, me, Benjamin and the other executives were having a meeting at my office.'")
+                                input("Mason Macaw: ' at 12:00 PM, Benjamin said that he needs to use the bathroom. I guide him directions while remaining at my office.'")
+                                input("mason Macaw: 'Later at 1:00 PM I went to check on him. I searched the bathroom, he was not there.'")
+                                input("Mason Macaw: 'me and the others searched around the house to find him.'")
+                                input("Mason Macaw: At 2:00 PM, My wife scream and Benjamin was found in my bedroom dead.'")
+                                input("Mason Macaw: We called the police imediately.'")
+                        elif choice == 4:
+                                input("Colan Corvid: Thats all of the questions I had. Thank you.")
+                                input("Mason Macaw: Hopefully my information Helped.")
+                                questions = False
+        if choice == 2:
+                input("Colan Approached Mason Macaw to see if he knows anything.")
+                input("Mason Macaw: 'Detective! How are you doing?'")
+                input("Colan Corvid: (What Should I say?)")
+                print("1. 'Im doing good.'")
+                print("2. 'I Feel fine i think.'")
+                print("3. 'Not so good.'")
+                choice = int(input("Input a Number: "))
+                if choice == 1:
+                        input("Colan Corvid: 'I have been feeling great. Thank you.'")
+                        input("Mason Macaw: 'Thats perfect, even for a detective.'")
+                elif choice == 2:
+                        input("Colan Corvid: 'I had a rough sleep, but I should feel good for the day.'")
+                        input("Mason Macaw: 'Well at least your here to help me that is.'")
+                elif choice == 3:
+                        input("Colan Corvid: 'I went through a terrible night yesterday.'")
+                        input("police Officer: 'Well, Sometimes the most important job is the hardest, Haha!'")
+                input("Colan Corvid: I would like to ask you some questions about this case.")
+                input("Police Officer: Ask anything. I have some information.")
+                input("Colan Corvid: (What Should I ask?)")
+                questions = True
+                while  questions == True:
+                        print("1. 'Who was the victim who was murdered?.'")
+                        print("2. 'Do you know Who was the murderer?'")
+                        print("3. 'What happened during the murder?'")
+                        print("4. 'Thats all of the questions I had.'")
+                        choice = int(input("Input a Number: "))
+                        if choice == 1:
+                                input("Colan Corvid: 'Who was the victim who was murdered?.'")
+                                input("mason Macaw: It was an old friend of mine, His name was Benjamin Bluejay.")
+                                input("Police Officer: He helped me with management my company, It was a shame he was killed.")
+                        elif choice == 2:
+                                input("Colan Corvid: 'Do you have and clues on Who was the murderer?'")
+                                input("Mason Macaw: 'I, still have no clue who did it. And I don't have anything that would help yet.'")
+                        elif choice == 3:
+                                input("Colan Corvid: 'What happened during the murder?'")
+                                input("Mason Macaw: 'Yes, me, Benjamin and the other executives were having a meeting at my office.'")
+                                input("Mason Macaw: ' at 12:00 PM, Benjamin said that he needs to use the bathroom. I guide him directions while remaining at my office.'")
+                                input("mason Macaw: 'Later at 1:00 PM I went to check on him. I searched the bathroom, he was not there.'")
+                                input("Mason Macaw: 'me and the others searched around the house to find him.'")
+                                input("Mason Macaw: At 2:00 PM, My wife scream and Benjamin was found in my bedroom dead.'")
+                                input("Mason Macaw: We called the police imediately.'")
+                        elif choice == 4:
+                                input("Colan Corvid: Thats all of the questions I had. Thank you.")
+                                input("Mason Macaw: Hopefully my information Helped.")
+                                questions = False
+                input("Colan Approached the police to see if they now know anything.")
+                input("Police Officer: 'Ah Detective Corvid. How are you doing?'")
+                input("Colan Corvid: (What Should I say?)")
+                print("1. 'Im doing good.'")
+                print("2. 'I Feel fine i think.'")
+                print("3. 'Not so good.'")
+                choice = int(input("Input a Number: "))
+                if choice == 1:
+                        input("Colan Corvid: 'I have been feeling great. Thank you.'")
+                        input("police Officer: 'That is great to hear.'")
+                elif choice == 2:
+                        input("Colan Corvid: 'I had a rough sleep, but I should feel good for the day.'")
+                        input("police Officer: 'Glad to hear that.'")
+                elif choice == 3:
+                        input("Colan Corvid: 'I went through a terrible night yesterday.'")
+                        input("police Officer: 'That is rough to hear.'")
+                input("Colan Corvid: I would like to ask you some questions about this case.")
+                input("Police Officer: Ask anything. I have some information.")
+                input("Colan Corvid: (What Should I ask?)")
+                questions = True
+                while  questions == True:
+                        print("1. 'Who was the victim who was murdered?.'")
+                        print("2. 'Did you find any evidence to who done it?'")
+                        print("3. 'Are there any suspects or witnesses that can lead closer?'")
+                        print("4. 'Thats all of the questions I had.'")
+                        choice = int(input("Input a Number: "))
+                        if choice == 1:
+                                input("Colan Corvid: 'Who was the victim who was murdered?.'")
+                                input("Police Officer: The Victim's name is Bejamin BlueJay. He was an executive for Macaw Industries.")
+                                input("Police Officer: he was found in the bathroom, with 3 stabs to the chest.")
+                        elif choice == 2:
+                                input("Colan Corvid: 'Are there any suspects or witnesses that can lead closer?'")
+                                input("Police Officer: 'We searched for more evidence, but we haven't found anything leading to an answer.'")
+                        elif choice == 3:
+                                input("Colan Corvid: 'Are there any suspects or witnesses that can lead closer?'")
+                                input("Police Officer: 'We do have three suspects: '")
+                                input("Police Officer: '1. Mary Macaw. The Wife of Mason.'")
+                                input("Police Officer: '2. Harry Humming. The Chef of the Macaw Manor.'")
+                                input("Police Officer: '3. Ryan Robin. The Butler of the Macaw Manor.'")
+                                input("Police Officer: '4. Mason Macaw. The Owner of Macaw Manor and CEO of Macaw Industries.'")
+                        elif choice == 4:
+                                input("Colan Corvid: Thats all of the questions I had. Thank you.")
+                                input("Police Officer: No problem.")
+                                questions = False
+                                
+                input("Colan Corvid: (Thats everyone. Time to solve this mystery.)")
