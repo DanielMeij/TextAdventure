@@ -510,6 +510,18 @@ while scene == "Conclusion":
         print("3. Ryan")
         print("4. Mason")
         choice = int(input("Input a Number: "))
+        if choice == 1:
+                input("'Colan Corvid: The Suspect who Murdered Benjamin BlueJay...'")
+                input("'Colan Corvid: was Mary!'")
+        elif choice == 2:
+                input("'Colan Corvid: The Suspect who Murdered Benjamin BlueJay...'")
+                input("'Colan Corvid: was Harry!'")
+        if choice == 3:
+                input("'Colan Corvid: The Suspect who Murdered Benjamin BlueJay...'")
+                input("'Colan Corvid: was Ryan!'")
+        elif choice == 4:
+                input("'Colan Corvid: The Suspect who Murdered Benjamin BlueJay...'")
+                input("'Colan Corvid: was Mason!'")
 
 while scene == "Ending":
         input("Colan then meets Penelope at the docks")
