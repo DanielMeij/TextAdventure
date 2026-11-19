@@ -1,6 +1,9 @@
+import sys
 #Characters: Colan Corvid
 scene = "Office"
 questions = False
+relationship = 0
+
 while scene == "Office":
         input("Colan Corvid: (June 3, 1929: Birds Eye Police HQ)")
         input("Colan Corvid: (After 30 Years for a world class Private Investigator, It be only a few days before retirment).")
@@ -21,6 +24,7 @@ while scene == "Office":
                 print("3: 'Oh, It's you.'")
                 choice = int(input("Input a Number: "))
                 if choice == 1:
+                        relationship += 1
                         input("Colan Corvid: 'I'm so happy to see you! I missed you?'")
                         input("Penelope Peacock: 'I missed you too. Sorry for not taking you calls, I was helping my brother for his business.'")
                         input("Colan Corvid: 'All is forgiven.'")
@@ -31,6 +35,7 @@ while scene == "Office":
                         input("Colan Corvid: 'That is Understandable.'")
                         input("...")
                 else:
+                        relationship -= 1
                         input("Colan Corvid: 'Oh, its you.'")
                         input("Penelope Peacock: 'Yeah, Sorry for not taking you calls, I was helping my brother for his business.'")
                         input("Colan Corvid: 'That wasn't my problem, but alright.'")
@@ -44,6 +49,7 @@ while scene == "Office":
                 print("3: 'You Should Go.'")
                 choice = int(input("Input a Number: "))
                 if choice == 1:
+                        relationship += 1
                         input("You walk over to the record player and play her favorite song.")
                         input("Penelope Peacock: 'Wait? Is This?!'")
                         input("Colan Corvid: 'your Favorite.'")
@@ -56,7 +62,8 @@ while scene == "Office":
                         input("Colan Corvid: Well, It has been an honor to see you again. Until we meet again!")
                         input("Penelope Peacock: Well, Ill see you then Colan.")
                         input("Penelope leaves out the door then closes it?")
-                else:
+                elif choice == 3:
+                        relationship -= 1
                         input("Colan Corvid: 'I ask that you leave at this time.'")
                         input("Penelope Peacock: 'What happened to you? you i thought we were in love. What happened?'")
                         input("Penelope Peacock: 'Ill Just, See you then.'")
@@ -79,6 +86,7 @@ while scene == "Office":
                                 print("3: 'Oh, It's you.'")
                                 choice = int(input("Input a Number: "))
                                 if choice == 1:
+                                        relationship += 1
                                         input("Colan Corvid: 'I'm so happy to see you! I missed you?'")
                                         input("Penelope Peacock: 'I missed you too. Sorry for not taking you calls, I was helping my brother for his business.'")
                                         input("Colan Corvid: 'All is forgiven.'")
@@ -89,6 +97,7 @@ while scene == "Office":
                                         input("Colan Corvid: 'That is Understandable.'")
                                         input("...")
                                 elif choice == 3:
+                                        relationship -= 1
                                         input("Colan Corvid: 'Oh, its you.'")
                                         input("Penelope Peacock: 'Yeah, Sorry for not taking you calls, I was helping my brother for his business.'")
                                         input("Colan Corvid: 'That wasn't my problem, but alright.'")
@@ -102,6 +111,7 @@ while scene == "Office":
                                 print("3: 'You Should Go.'")
                                 choice = int(input("Input a Number: "))
                                 if choice == 1:
+                                        relationship += 1
                                         input("You walk over to the record player and play her favorite song.")
                                         input("Penelope Peacock: 'Wait? Is This?!'")
                                         input("Colan Corvid: 'your Favorite.'")
@@ -115,15 +125,18 @@ while scene == "Office":
                                         input("Penelope Peacock: Well, Ill see you then Colan.")
                                         input("Penelope leaves out the door then closes it?")
                                 elif choice == 3:
+                                        relationship -= 1
                                         input("Colan Corvid: 'I ask that you leave at this time.'")
                                         input("Penelope Peacock: 'What happened to you? you i thought we were in love. What happened?'")
                                         input("Penelope Peacock: 'Ill Just, See you then.'")
                                         input("Penelope leaves out the door then closes it?")
                 elif choice == 2:
+                        relationship -= 1
                         input("Colan Corvid: 'I am currently busy right now. I ask you to leave.")
                         input("Penelope Peacock: Well I just want to let you know that I would be leaving in a few days. Guess we will talk agin at the train station.")
                         input("Penelope Walks away from your door.")
         elif choice == 3:
+                relationship -= 1
                 input("...")
                 input("*The Door Knocks again.")
                 input("Colan Corvid: (Someone is knocking at my door. What should I do?)")
@@ -142,6 +155,7 @@ while scene == "Office":
                                 print("3: 'Oh, It's you.'")
                                 choice = int(input("Input a Number: "))
                                 if choice == 1:
+                                        relationship += 1
                                         input("Colan Corvid: 'I'm so happy to see you! I missed you?'")
                                         input("Penelope Peacock: 'I missed you too. Sorry for not taking you calls, I was helping my brother for his business.'")
                                         input("Colan Corvid: 'All is forgiven.'")
@@ -152,6 +166,7 @@ while scene == "Office":
                                         input("Colan Corvid: 'That is Understandable.'")
                                         input("...")
                                 elif choice == 3:
+                                        relationship -= 1
                                         input("Colan Corvid: 'Oh, its you.'")
                                         input("Penelope Peacock: 'Yeah, Sorry for not taking you calls, I was helping my brother for his business.'")
                                         input("Colan Corvid: 'That wasn't my problem, but alright.'")
@@ -165,6 +180,7 @@ while scene == "Office":
                                 print("3: 'You Should Go.'")
                                 choice = int(input("Input a Number: "))
                                 if choice == 1:
+                                        relationship += 1
                                         input("You walk over to the record player and play her favorite song.")
                                         input("Penelope Peacock: 'Wait? Is This?!'")
                                         input("Colan Corvid: 'your Favorite.'")
@@ -178,6 +194,7 @@ while scene == "Office":
                                         input("Penelope Peacock: Well, Ill see you then Colan.")
                                         input("Penelope leaves out the door then closes it?")
                                 elif choice == 3:
+                                        relationship -= 1
                                         input("Colan Corvid: 'I ask that you leave at this time.'")
                                         input("Penelope Peacock: 'What happened to you? you i thought we were in love. What happened?'")
                                         input("Penelope Peacock: 'Ill Just, See you then.'")
@@ -200,6 +217,7 @@ while scene == "Office":
                                                 print("3: 'Oh, It's you.'")
                                                 choice = int(input("Input a Number: "))
                                                 if choice == 1:
+                                                        relationship += 1
                                                         input("Colan Corvid: 'I'm so happy to see you! I missed you?'")
                                                         input("Penelope Peacock: 'I missed you too. Sorry for not taking you calls, I was helping my brother for his business.'")
                                                         input("Colan Corvid: 'All is forgiven.'")
@@ -210,6 +228,7 @@ while scene == "Office":
                                                         input("Colan Corvid: 'That is Understandable.'")
                                                         input("...")
                                                 elif choice == 3:
+                                                        relationship -= 1
                                                         input("Colan Corvid: 'Oh, its you.'")
                                                         input("Penelope Peacock: 'Yeah, Sorry for not taking you calls, I was helping my brother for his business.'")
                                                         input("Colan Corvid: 'That wasn't my problem, but alright.'")
@@ -223,6 +242,7 @@ while scene == "Office":
                                                 print("3: 'You Should Go.'")
                                                 choice = int(input("Input a Number: "))
                                                 if choice == 1:
+                                                        relationship += 1
                                                         input("You walk over to the record player and play her favorite song.")
                                                         input("Penelope Peacock: 'Wait? Is This?!'")
                                                         input("Colan Corvid: 'your Favorite.'")
@@ -236,15 +256,18 @@ while scene == "Office":
                                                         input("Penelope Peacock: Well, Ill see you then Colan.")
                                                         input("Penelope leaves out the door then closes it?")
                                                 elif choice == 3:
+                                                        relationship -= 1
                                                         input("Colan Corvid: 'I ask that you leave at this time.'")
                                                         input("Penelope Peacock: 'What happened to you? you i thought we were in love. What happened?'")
                                                         input("Penelope Peacock: 'Ill Just, See you then.'")
                                                         input("Penelope leaves out the door then closes it?")
                                 elif choice == 2:
+                                        relationship -= 1
                                         input("Colan Corvid: 'I am currently busy right now. I ask you to leave.")
                                         input("Penelope Peacock: Well I just want to let you know that I would be leaving in a few days. Guess we will talk agin at the train station.")
                                         input("Penelope Walks away from your door.")
                 elif choice == 3:
+                        relationship -= 1
                         input("...")
                         input("Colan Hears a *Hmph from behind the door, then hears the sound high heels fading.")
         input("...")
@@ -446,3 +469,21 @@ while scene == "Mansion Entrance.":
                                 questions = False
                                 
                 input("Colan Corvid: (Thats everyone. Time to solve this mystery.)")
+                scene = "Main"
+
+while scene == "Main":
+        input("Colan Corvid: (What Should I Do?)")
+        print("1. Interrogate the suspects.")
+        print("2. Search for Clues.")
+        print("3. Conclude Your Answer.")
+        choice = int(input("Input a Number: "))
+        if choice == 1:
+                input("Colan Corvid: (Lets see what the suspects have to say?)")
+        elif choice == 2:
+                input("Colan Corvid: (Lets see what the suspects have to say?)")
+        elif choice == 3:
+                input("Colan Corvid: (Looks Like I got my Answer.)")
+                scene = "Conclusion"
+
+while scene == "Conclusion":
+        input("Colan approaches the officers and the suspects.")
