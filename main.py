@@ -491,9 +491,11 @@ while scene == "Main":
         choice = int(input("Input a Number: "))
         if choice == 1:
                 input("Colan Corvid: (Lets see what the suspects have to say?)")
+                scene = "Suspects"
         elif choice == 2:
                 input("Colan Corvid: (Lets Look for clues.)")
-        elif choice == 3:
+                input("Colan Corvid: (Where should I Search?)")
+        elif choice == 4:
                 input("Colan Corvid: (Looks Like I got my Answer.)")
                 scene = "Conclusion"
 
@@ -513,15 +515,19 @@ while scene == "Conclusion":
         if choice == 1:
                 input("'Colan Corvid: The Suspect who Murdered Benjamin BlueJay...'")
                 input("'Colan Corvid: was Mary!'")
+                input("Mary Macaw: 'Pardon?'")
         elif choice == 2:
                 input("'Colan Corvid: The Suspect who Murdered Benjamin BlueJay...'")
                 input("'Colan Corvid: was Harry!'")
+                input("Harry Humming: 'No Wait It wasen't Me!'")
         if choice == 3:
                 input("'Colan Corvid: The Suspect who Murdered Benjamin BlueJay...'")
                 input("'Colan Corvid: was Ryan!'")
+                input("Ryan Robin: 'WHAT!'")
         elif choice == 4:
                 input("'Colan Corvid: The Suspect who Murdered Benjamin BlueJay...'")
                 input("'Colan Corvid: was Mason!'")
+                input("Mason Macaw: 'What! How did you-'")
 
 while scene == "Ending":
         input("Colan then meets Penelope at the docks")
