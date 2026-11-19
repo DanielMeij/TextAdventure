@@ -1,12 +1,12 @@
 import sys
-#Characters: Colan Corvid
+# Its still a work in progress.
 scene = "Office"
 questions = False
 relationship = 0
 
 while scene == "Office":
         input("Colan Corvid: (June 3, 1929: Birds Eye Police HQ)")
-        input("Colan Corvid: (After 30 Years for a world class Private Investigator, It be only a few days before retirment).")
+        input("Colan Corvid: (I am currently sitting at my desk doing paperwork on a police report).")
         input("*Someone knocks on your door.")
         input("Colan Corvid: (Someone is knocking at my door. What should I do?)")
         print("1: Open the door.")
@@ -274,8 +274,19 @@ while scene == "Office":
         input("*Another Knock comes from your door.")
         input("*A young Intern requested to open.")
         input("Intern: Sir Sir, We got a call. from officers outside.")
-        input("")
-        input("Colan Corvid: Looks like Retirment would have to wait. lets see who really done it.")
+        input("Intern: It reports that we got a murder at Macaw Manor and we need you detective to solve it.")
+        print("1. Looks like the world needs me. lets see who really done it")
+        print("2. Nah, I won't be solving it for today.")
+        choice = int(input("Input a Number: "))
+        if choice == 1:
+                input("Colan Corvid: Looks like the world needs me. lets see who really done it.")
+        if choice == 2:
+                input("Colan Corvid: Why is this place so busy. You know what I am not going.")
+                input("And Just like that, Colan Corvid Got fired for not doing his job.")
+                print("----------------------------------")
+                print("Ending 1/5: FIRED")
+                print("----------------------------------")
+                sys.exit(0)
         scene = "Mansion Entrance."
 
 while scene == "Mansion Entrance.":
@@ -480,10 +491,46 @@ while scene == "Main":
         if choice == 1:
                 input("Colan Corvid: (Lets see what the suspects have to say?)")
         elif choice == 2:
-                input("Colan Corvid: (Lets see what the suspects have to say?)")
+                input("Colan Corvid: (Lets Look for clues.)")
         elif choice == 3:
                 input("Colan Corvid: (Looks Like I got my Answer.)")
                 scene = "Conclusion"
 
 while scene == "Conclusion":
         input("Colan approaches the officers and the suspects.")
+
+while scene == "Ending":
+        input("Colan then meets Penelope at the docks")
+        input("Penelope Peacock: Colan.")
+        input("Colan Corvid: Penelope.")
+        if relationship < 0:
+                input("Colan Corvid: (What should I say next?)")
+                print("1. 'Im sorry for the way I treated you'")
+                print("2. 'Im here to say goodbye.'")
+                choice = int(input("Input a Number: "))
+                if choice == 1:
+                        relationship += 1
+                        print("Colan Corvid: 'I want to say sorry for the way I treated you.'")
+                        print("Penelope Peacock: its alright Colan I forgive you.")
+                elif choice == 2:
+                        input("Colan Corvid: 'Im here to say goodbye Penelope.'")
+                        input("Penelope: Glad to that you are here Colan.")
+                input("The boat arrive to pick Penelope up.")
+                input("Penelope Peacock: 'Well I guess this is a farewell.")
+                input('Colan Corvid: Farewell Penelope.')
+        else:
+                input("Colan Corvid: (What should I say next?)")
+                print("1. 'I was hoping we would see eachother again someday.'")
+                print("2. 'Im here to say goodbye.'")
+                choice = int(input("Input a Number: "))
+                if choice == 1:
+                        relationship += 1
+                        print("Colan Corvid: 'I was hoping that we would see eachother again, one day.'")
+                        print("Penelope Peacock: .")
+                elif choice == 2:
+                        input("Colan Corvid: 'Im here to say goodbye Penelope.'")
+                        input("Penelope: Glad to that you are here Colan.")
+                input("The boat arrive to pick Penelope up.")
+                input("Penelope Peacock: 'Well I guess this is a farewell.")
+                input('Colan Corvid: Farewell Penelope.')
+                
