@@ -5,6 +5,7 @@ questions = False
 relationship = 0
 notes = "notes: "
 correctAnswer = False
+attacked = False
 
 while scene == "Office":
         input("Colan Corvid: (June 3, 1929: Birds Eye Police HQ)")
@@ -488,12 +489,11 @@ while scene == "Main":
         input("Colan Corvid: (What Should I Do?)")
         print("1. Interrogate the suspects.")
         print("2. Search for Clues.")
-        print("3. Look at notes.")
-        print("4. Conclude Your Answer.")
+        print("3. Conclude Your Answer.")
         choice = int(input("Input a Number: "))
         if choice == 1:
                 input("Colan Corvid: (Lets see what the suspects have to say?)")
-                scene = "Suspects"
+                scene = "Suspects."
         elif choice == 2:
                 input("Colan Corvid: (Lets Look for clues.)")
                 input("Colan Corvid: (Where should I Search?)")
@@ -511,10 +511,132 @@ while scene == "Main":
                         input("Colan Corvid: (Lets Check the Meeting Room)")
                         scene = "MeetingRoom"
         elif choice == 3:
-                input()
-        elif choice == 4:
                 input("Colan Corvid: (Looks Like I got my Answer.)")
                 scene = "Conclusion"
+
+while scene == "Suspects":
+        input("who should I ask questions to?")
+        print("1. Mary Macaw.")
+        print("2. Harry Humming.")
+        print("3. Ryan Robin.")
+        print("4. Mason Macaw.")
+        print("5. Go Back.")
+        choice = int(input("Input a Number: "))
+        if choice == 1:
+                input("Colan Corvid: Hello Mary. How are you doing?")
+                input("Mary Macaw: Traumatic since the murder, But I feel a little better.")
+                input("Colan Corvid: Can you tell me what you were doing during the murder?")
+                input("Mary Macaw: 'At around 12:30 PM I have returned home after getting a drink at the cafe.'")
+                input("Mary Macaw: 'I spend the next hour Knitting downstairs, while hearing Mason Walking around as he was searching for something.'")
+                input("Mary Macaw: 'At 2:00 PM, I went to my bedroom to search for more yarn. Then I saw Benjamins Body on the floor!'")
+                input("Mary Macaw: 'I screamed in horror as Mason then called the police.'")
+                input("Mary Macaw: 'He was hesitant on calling them, but he continued.'")
+                input("Colan Corvid: Thank you for your Alibi, this might help us find who did it.")
+        elif choice == 2:
+                input("Colan Corvid: Hello Harry. How are you doing?")
+                input("Harry Humming: Doing good, I just finished making lunch.")
+                input("Colan Corvid: Can you tell me what you were doing during the murder?")
+                input("Harry Humming: 'I was making Lunch for the executives at 12:00 PM.'")
+                input("Harry Humming: 'Then at 1:00 PM as I was sending the meals in, I saw Mason Go into his room. I saw Ryan Vacumming the floors as he passes.'")
+                input("Harry Humming: 'And at 2:00 PM, I Heard Mary Scream. Then I heard Mason called the police.'")
+                input("Colan Corvid: Thank you for your Alibi, this might help us find who did it.")
+        elif choice == 3:
+                input("Colan Corvid: Hello Ryan. How are you doing?")
+                input("Ryan Robin: Fundimentaly Well.")
+                input("Colan Corvid: Can you tell me what you were doing during the murder?")
+                input("Ryan Robin: 'I was vacuming the floors staring from 12:PM to 2:00 PM.'")
+                input("Ryan Robin: 'While Vacumming, I saw Mason walk into his room at 1:00 PM.'")
+                input("Ryan Robin: 'At 2:00 PM, I heard Mary Scream.'")
+                input("Ryan Robin: 'I saw mason be hesitant before calling the police.'")
+                input("Colan Corvid: Thank you for your Alibi, this might help us find who did it.")
+        elif choice == 4:
+                input("Colan Corvid: Hello Mason. How are you doing?")
+                input("Mason Macaw: Im doing alright, I think.")
+                input("Colan Corvid: Can you tell me what you were doing during the murder?")
+                input("Mason Macaw: 'Yes, me, Benjamin and the other executives were having a meeting at my office.'")
+                input("Mason Macaw: ' at 12:00 PM, Benjamin said that he needs to use the bathroom. I guide him directions while remaining at my office.'")
+                input("mason Macaw: 'Later at 1:00 PM I went to check on him. I searched the bathroom, he was not there.'")
+                input("Mason Macaw: 'me and the others searched around the house to find him.'")
+                input("Mason Macaw: At 2:00 PM, My wife scream and Benjamin was found in my bedroom dead.'")
+                input("Mason Macaw: We called the police imediately.'")
+                input("Colan Corvid: Thank you for your Alibi, this might help us find who did it.")
+
+while scene == "Bathroom":
+        input("Colan Corvid: What should I find here?")
+        print("1. Check the Drawers.")
+        print("2. Check the Sink.")
+        print("3. Check the Shower.")
+        print("4. Go Back.")
+        choice = int(input("Input a Number: "))
+        if choice == 1:
+                input("Colan Checked the Drawers.")
+                input("Colan Corvid: Nothing in here.")
+        if choice == 2:
+                input("Colan Checked the Sink.")
+                input("Colan Corvid: Nothing in here.")
+        if choice == 3:
+                input("Colan Checked the Showers.")
+                input("Colan Corvid: Nothing in here.")
+        if choice == 4:
+                input("Colan Corvid: i should Go back.")
+                scene = "Main"
+
+while scene == "Bedroom":
+        if attacked == False:
+                input("Just as I was about to check the Bedroom, Colan was attacked by a bird with a mask.")
+                input("Colan Corvid: (I need to defend myself. What should I do?)")
+                print("1. Punch the Chest.")
+                print("2. Attempt to block the knife.")
+                print("3. Hit the eye.")
+                choice = int(input("Input a Number: "))
+                if choice == 3:
+                        attacked == True
+                        input("That Punch was enough to stop the attacker as he ran away.")
+                else:
+                        input("Colan's attempt to block was unseccesful and was stabbed afterwards, killing Him.")
+                        print("----------------------------------")
+                        print("Ending 2/5: Kill or Be Killed.")
+                        print("----------------------------------")
+                        sys.exit(0)
+        input("Colan Corvid: What should I find here?")
+        print("1. Check the Body.")
+        print("2. Check the Drawers.")
+        print("3. Check the Bed.")
+        print("4. Go Back.")
+        choice = int(input("Input a Number: "))
+        if choice == 1:
+                input("Colan Checked the Body.")
+                input("Colan Corvid: I found a feather. It is red just like The Macaws.")
+        if choice == 2:
+                input("Colan Checked the Drawers.")
+                input("Colan Corvid: Nothing in here.")
+        if choice == 3:
+                input("Colan Checked the Bed.")
+                input("Colan Corvid: Nothing in here.")
+        if choice == 4:
+                input("Colan Corvid: i should Go back.")
+                scene = "Main"
+
+while scene == "MeetingRoom":
+        input("Colan Corvid: What should I find here?")
+        print("1. Check the Cabinets.")
+        print("2. Check the Desk.")
+        print("3. Check the TV.")
+        print("4. Go Back.")
+        choice = int(input("Input a Number: "))
+        if choice == 1:
+                input("Colan Checked the Cabinets.")
+                input("Colan Corvid: Nothing in here.")
+        if choice == 2:
+                input("Colan Checked the Desk.")
+                input("Colan Corvid: I found Mason's Journal.")
+                input("Colan Corvid: Turns out, Benjamin used his position to gain more money and Mason didn't liked that.")
+        if choice == 3:
+                input("Colan Checked the TV.")
+                input("Colan Corvid: Nothing in here.")
+        if choice == 4:
+                input("Colan Corvid: i should Go back.")
+                scene = "Main"
 
 while scene == "Conclusion":
         input("Colan gathers the police officers and the suspects.")
@@ -537,7 +659,7 @@ while scene == "Conclusion":
                 input("'Colan Corvid: The Suspect who Murdered Benjamin BlueJay...'")
                 input("'Colan Corvid: was Harry!'")
                 input("Harry Humming: 'No Wait It wasen't Me!'")
-        if choice == 3:
+        elif choice == 3:
                 input("'Colan Corvid: The Suspect who Murdered Benjamin BlueJay...'")
                 input("'Colan Corvid: was Ryan!'")
                 input("Ryan Robin: 'WHAT!'")
@@ -554,6 +676,18 @@ while scene == "Conclusion":
                 input("Colan Corvid: (Unfortunately for him, the police caught him in the end. He was arrested for the murder of Benjamin BlueJay.)")
                 input("Colan Corvid: (My job isn't over yet, I must meet with someone at the docks.)")
                 scene = "Ending"
+        if correctAnswer == False:
+                input("Colan Corvid: 'Firstly...'")
+                input("Colan Corvid: 'Uh...'")
+                input("Colan Corvid: 'Because your ugly?'")
+                input("Police Officer: 'So you couldn't solve the mystery?'")
+                input("Colan Corvid: 'Tried to lucky guess?'")
+                input("Police Officer: 'Yeah, Im reporting this to the chief.'")
+                input("Thus, Colan was Fired for his inconvience with his answer, All of the suspects are in custody till one was proven guilty in court.")
+                print("----------------------------------")
+                print("Ending 3/5: Random Guessing")
+                print("----------------------------------")
+                sys.exit(0)
 
 while scene == "Ending":
         input("Colan then meets Penelope at the docks")
