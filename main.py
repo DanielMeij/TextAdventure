@@ -1,5 +1,5 @@
 import sys
-# Its still a work in progress.
+
 active = True
 scene = "Main"
 questions = False
@@ -7,6 +7,7 @@ relationship = 0
 correctAnswer = False
 attacked = False
 while active == True:
+        #Office Scene
         while scene == "Office":
                 input("Colan Corvid: (June 3, 1929: Birds Eye Police HQ)")
                 input("Colan Corvid: (I am currently sitting at my desk doing paperwork on a police report).")
@@ -292,6 +293,7 @@ while active == True:
                         sys.exit(0)
                 scene = "Mansion Entrance."
 
+        #Mansion Entrance Scene
         while scene == "Mansion Entrance.":
                 print("")
                 input("Colan Corvid: (June 4, 1929: The Macaw's Mansion)")
@@ -485,6 +487,7 @@ while active == True:
                         input("Colan Corvid: (Thats everyone. Time to solve this mystery.)")
                 scene = "Main"
 
+        # Main Scene
         while scene == "Main":
                 input("Colan Corvid: (What Should I Do?)")
                 print("1. Interrogate the suspects.")
@@ -514,6 +517,7 @@ while active == True:
                         input("Colan Corvid: (Looks Like I got my Answer.)")
                         scene = "Conclusion"
 
+        # Suspects Scene
         while scene == "Suspects":
                 input("who should I ask questions to?")
                 print("1. Mary Macaw.")
@@ -564,6 +568,7 @@ while active == True:
                                 input("Colan Corvid: I should Go back.")
                                 scene = "Main"
 
+        # Bathroom Scene
         while scene == "Bathroom":
                 input("Colan Corvid: What should I find here?")
                 print("1. Check the Drawers.")
@@ -584,6 +589,7 @@ while active == True:
                         input("Colan Corvid: I should Go back.")
                         scene = "Main"
 
+        # Bedroom Scene
         while scene == "Bedroom":
                 if attacked == False:
                         input("Just as I was about to check the Bedroom, Colan was attacked by a bird with a mask.")
@@ -621,6 +627,7 @@ while active == True:
                         input("Colan Corvid: i should Go back.")
                         scene = "Main"
 
+        # Meeting Room Scene
         while scene == "MeetingRoom":
                 input("Colan Corvid: What should I find here?")
                 print("1. Check the Cabinets.")
@@ -642,6 +649,7 @@ while active == True:
                         input("Colan Corvid: i should Go back.")
                         scene = "Main"
 
+        # Conclusion Scene
         while scene == "Conclusion":
                 input("Colan gathers the police officers and the suspects.")
                 input("Police Officer: 'So, Who do we arrest?'")
@@ -693,6 +701,7 @@ while active == True:
                         print("----------------------------------")
                         sys.exit(0)
 
+        # Ending Scene
         while scene == "Ending":
                 input("Colan then meets Penelope at the docks")
                 input("Penelope Peacock: Colan.")
